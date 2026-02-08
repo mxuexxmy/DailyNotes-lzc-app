@@ -1,0 +1,24 @@
+lzc-sdk-version: "0.1"
+name: DailyNotes
+package: xyz.mxue.dailynotes
+version: 0.0.1
+description: 使用 DailyNotes，您可以记下一天中随机的想法和笔记。您可以轻松跟踪一天中的待办事项。
+homepage: https://github.com/m0ngr31/DailyNotes
+author: m0ngr31
+application:
+  subdomain: dailynotes
+  background_task: false
+  multi_instance: false
+  gpu_accel: false
+  kvm_accel: false
+  usb_accel: false
+  routes:
+    - /=http://server.xyz.mxue.dailynotes.lzcapp:5000/
+services:
+  server:
+    image: registry.lazycat.cloud/mxuexxmy/m0ngr31/dailynotes:fee45ab299434cbc
+    environment:
+      - API_SECRET_KEY=lazycatcloud.cloudlazycat
+      - DB_ENCRYPTION_KEY=47JBSNKrdv7cCtX0LUfbx9aTkgutcJK4iLDTPbHRAOE=
+    binds:
+      - /lzcapp/var/config:/app/config

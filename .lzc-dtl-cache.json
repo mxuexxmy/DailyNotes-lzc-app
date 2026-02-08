@@ -1,0 +1,30 @@
+{
+  "name": "DailyNotes",
+  "package": "xyz.mxue.dailynotes",
+  "description": "使用 DailyNotes，您可以记下一天中随机的想法和笔记。您可以轻松跟踪一天中的待办事项。",
+  "homepage": "https://github.com/m0ngr31/DailyNotes",
+  "author": "m0ngr31",
+  "app_features": [],
+  "subdomain": "dailynotes",
+  "version": "0.0.1",
+  "iconPath": "lzc-app-icon.png",
+  "composePath": "docker-compose.yml",
+  "unsupported_platforms": [],
+  "lastRouteType": "from_compose",
+  "port_mappings": {
+    "server_5000_5000": {
+      "use": true,
+      "type": "http",
+      "path": "/",
+      "targetPath": "/"
+    }
+  },
+  "image_m0ngr31_dailynotes": {
+    "originalImage": "m0ngr31/dailynotes",
+    "pushTarget": "lazycat",
+    "newImageName": "registry.lazycat.cloud/mxuexxmy/m0ngr31/dailynotes:fee45ab299434cbc",
+    "timestamp": "2025-03-18T14:45:07.843Z"
+  },
+  "server_volume_/app/config_action": "emptyDir",
+  "server_volume_/app/config_location": "app_data"
+}

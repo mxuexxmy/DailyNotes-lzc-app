@@ -1,0 +1,10 @@
+services: 
+    server:
+        image: m0ngr31/dailynotes
+        ports:
+            - 5000:5000
+        volumes:
+            - ./dailynotes-volume:/app/config
+        environment: 
+            API_SECRET_KEY: lazycatcloud.cloudlazycat
+            DB_ENCRYPTION_KEY: 47JBSNKrdv7cCtX0LUfbx9aTkgutcJK4iLDTPbHRAOE=
